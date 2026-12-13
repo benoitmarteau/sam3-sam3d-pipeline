@@ -1,12 +1,12 @@
 # SAM3-SAM3D-Pipeline
 
-> **A personal project combining Meta's SAM3 and SAM3D for text-to-3D object extraction**
+> **Text-prompted 2D-to-3D mesh extraction pipeline combining Meta SAM3 and SAM3D**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Generate 3D objects from images using text prompts.**
 
-This is a **personal integration project** that combines two excellent Meta AI research projects:
+A unified 2D-to-3D object extraction pipeline combining two Meta AI foundation models:
 - [**SAM3**](https://github.com/facebookresearch/sam3) (Segment Anything Model 3) for text-based segmentation
 - [**SAM3D**](https://github.com/facebookresearch/sam-3d-objects) for single-image 3D reconstruction
 
